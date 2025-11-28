@@ -1,5 +1,6 @@
 import { BrainCircuit, ShieldCheck, LayoutGrid, Network } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
+import { MicrochipPattern } from "./MicrochipPattern";
 
 const features = [
   {
@@ -38,17 +39,20 @@ export const FeaturesSection = () => {
         </div>
 
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6">
-          {features.map((feature) => (
-            <Card key={feature.title} className="p-6 shadow-level-1 hover:shadow-level-2 hover:-translate-y-1 transition-all duration-300 ease-in-out hover:border-primary/20">
-              <CardHeader className="p-0">
-                <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
-                  {feature.icon}
-                </div>
-                <CardTitle className="text-xl font-semibold">{feature.title}</CardTitle>
-              </CardHeader>
-              <CardContent className="p-0 mt-2">
-                <p className="text-secondary">{feature.description}</p>
-              </CardContent>
+          {features.map((feature, i) => (
+            <Card key={feature.title} className="relative p-6 shadow-level-1 hover:shadow-level-2 hover:-translate-y-1 transition-all duration-300 ease-in-out hover:border-primary/20 overflow-hidden">
+              <MicrochipPattern id={`feature-pattern-${i}`} className="absolute -right-1/4 -top-1/4 h-1/2 w-1/2 opacity-10" />
+              <div className="relative">
+                <CardHeader className="p-0">
+                  <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                    {feature.icon}
+                  </div>
+                  <CardTitle className="text-xl font-semibold">{feature.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="p-0 mt-2">
+                  <p className="text-secondary">{feature.description}</p>
+                </CardContent>
+              </div>
             </Card>
           ))}
         </div>
