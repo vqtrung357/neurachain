@@ -1,11 +1,11 @@
 import { Button } from "./ui/button";
 import { ChevronDown } from "lucide-react";
-import { MicrochipPattern } from "./MicrochipPattern";
+import { HeroIllustration } from "./HeroIllustration";
 
 export const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-[72px] overflow-hidden">
-      <MicrochipPattern id="hero-pattern" className="opacity-10" />
+      <HeroIllustration />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(0,102,255,0.06)_0%,_transparent_60%)]" />
       
       <div className="relative z-10 container text-center">

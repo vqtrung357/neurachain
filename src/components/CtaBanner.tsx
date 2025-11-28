@@ -1,9 +1,11 @@
 import { Button } from "./ui/button";
+import { MicrochipPattern } from "./MicrochipPattern";
 
 export const CtaBanner = () => {
   return (
-    <section className="bg-primary text-primary-foreground">
-      <div className="container text-center py-20">
+    <section className="relative bg-primary text-primary-foreground overflow-hidden">
+      <MicrochipPattern id="cta-pattern" className="opacity-10" />
+      <div className="relative container text-center py-20">
         <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
           Ready to Automate Your Trading?
         </h2>
